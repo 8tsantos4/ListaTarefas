@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">ListaTarefas</string>
+    <string name="nome">Tiago Santos</string>
+    <string name="num">f39202</string>
+    <string name="app">Lista de Tarefas</string>
+    <string name="apagar">APAGAR</string>
+    <string name="done">Feito!</string>
+    <string name="alta">Alta</string>
+    <string name="media">Média</string>
+    <string name="baixa">Baixa</string>
+    <string name="Welcome">BEM-VINDO</string>
+
+</resources>

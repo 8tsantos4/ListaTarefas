@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/backgrounddoistres"
+    android:orientation="vertical"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="40dp"
+        android:layout_margin="25dp"
+        android:autoSizeTextType="uniform"
+        android:gravity="center"
+        android:text="@string/app"
+        android:textColor="@color/black" />
+
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="261dp"
+        android:layout_marginLeft="75dp"
+        android:layout_marginRight="75dp"
+        android:src="@drawable/logoapp" />
+
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="50dp"
+        android:hint="Username:"
+        android:textSize="18sp"
+        android:textColorHint="@color/black"
+        android:textColor="@color/cinza"
+        android:textAlignment="center"
+        android:id="@+id/editUser"/>
+
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="50dp"
+        android:layout_marginRight="50dp"
+        android:layout_marginBottom="25dp"
+        android:inputType="textPassword"
+        android:hint="Password:"
+        android:textSize="18sp"
+        android:textColorHint="@color/black"
+        android:textAlignment="center"
+        android:textColor="@color/cinza"
+        android:id="@+id/editPass"/>
+
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="20dp"
+        android:layout_margin="25dp"
+        android:text="LOGIN"
+        android:backgroundTint="@color/verdelog"
+        android:textColor="@color/black"
+        android:autoSizeTextType="uniform"
+        android:gravity="center"
+        android:id="@+id/btnLogin"/>
+
+</LinearLayout>
